@@ -1,0 +1,12 @@
+# Copy this into C:\Users\<you>\.dbt\profiles.yml and fill in host and http_path.
+fuel_station:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      database: workspace
+      schema: fuel_dbt
+      host: YOUR-HOST
+      http_path: YOUR-HTTP-PATH
+      auth_type: oauth
+      threads: 4

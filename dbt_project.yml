@@ -1,0 +1,12 @@
+name: 'fuel_station'
+version: '1.0.0'
+profile: 'fuel_station'
+
+models:
+  fuel_station:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,691 @@
+month_start,station_label,product,sold_litres,target_litres,revenue,stock_difference_litres
+2025-01-01,"Bypass, Multan",Diesel,96908,103100,25687806.32,-18
+2025-01-01,"Bypass, Multan",Hi-Octane,15348,16300,4749329.72,1
+2025-01-01,"Bypass, Multan",Petrol,131327,141100,32832929.52,-46
+2025-01-01,"Canal Road, Lahore",Diesel,143321,157700,37991198.18,-54
+2025-01-01,"Canal Road, Lahore",Hi-Octane,23125,24900,7155907.90,6
+2025-01-01,"Canal Road, Lahore",Petrol,200625,215800,50160403.80,25
+2025-01-01,"Expressway, Islamabad",Diesel,133649,145600,35426813.06,47
+2025-01-01,"Expressway, Islamabad",Hi-Octane,21275,23000,6583378.50,-5
+2025-01-01,"Expressway, Islamabad",Petrol,185496,199200,46373086.96,62
+2025-01-01,"GT Road, Gujranwala",Diesel,106044,115300,28110349.68,-23
+2025-01-01,"GT Road, Gujranwala",Hi-Octane,16672,18200,5159027.28,-6
+2025-01-01,"GT Road, Gujranwala",Petrol,148904,157700,37229066.84,-34
+2025-01-01,"Highway, Hyderabad",Diesel,83569,91000,22152960.58,-22
+2025-01-01,"Highway, Hyderabad",Hi-Octane,13411,14400,4149933.34,-4
+2025-01-01,"Highway, Hyderabad",Petrol,114652,124500,28666207.32,-42
+2025-01-01,"Main Road, Peshawar",Diesel,90624,97100,24022685.76,-20
+2025-01-01,"Main Road, Peshawar",Hi-Octane,14388,15300,4452255.32,3
+2025-01-01,"Main Road, Peshawar",Petrol,123673,132800,30920332.08,-2
+2025-01-01,"Multan Road, Lahore",Diesel,111758,121300,29624541.56,23
+2025-01-01,"Multan Road, Lahore",Hi-Octane,17357,19200,5370986.18,0
+2025-01-01,"Multan Road, Lahore",Petrol,153134,166000,38291339.44,78
+2025-01-01,"Ring Road, Lahore",Diesel,130313,139500,34544029.22,34
+2025-01-01,"Ring Road, Lahore",Hi-Octane,20612,22000,6378231.68,12
+2025-01-01,"Ring Road, Lahore",Petrol,175107,190900,43781860.92,-27
+2025-01-01,"Shahrah, Karachi",Diesel,142821,151700,37856816.34,-59
+2025-01-01,"Shahrah, Karachi",Hi-Octane,21961,23900,6795676.94,-9
+2025-01-01,"Shahrah, Karachi",Petrol,195226,207500,48809791.96,-14
+2025-01-01,"Susan Road, Faisalabad",Diesel,100834,109200,26728498.12,3
+2025-01-01,"Susan Road, Faisalabad",Hi-Octane,16020,17200,4957319.40,7
+2025-01-01,"Susan Road, Faisalabad",Petrol,139423,149400,34856387.88,84
+2025-02-01,"Bypass, Multan",Diesel,88156,93200,23616649.77,31
+2025-02-01,"Bypass, Multan",Hi-Octane,13654,14700,4154463.08,-6
+2025-02-01,"Bypass, Multan",Petrol,123359,127500,31150974.91,-14
+2025-02-01,"Canal Road, Lahore",Diesel,135043,142500,36176047.65,39
+2025-02-01,"Canal Road, Lahore",Hi-Octane,21644,22500,6584935.78,2
+2025-02-01,"Canal Road, Lahore",Petrol,184713,195000,46640161.37,-9
+2025-02-01,"Expressway, Islamabad",Diesel,124217,131500,33276249.09,21
+2025-02-01,"Expressway, Islamabad",Hi-Octane,19824,20800,6030926.46,2
+2025-02-01,"Expressway, Islamabad",Petrol,172438,180000,43540845.37,-41
+2025-02-01,"GT Road, Gujranwala",Diesel,97076,104100,26005496.82,29
+2025-02-01,"GT Road, Gujranwala",Hi-Octane,15653,16400,4761931.54,4
+2025-02-01,"GT Road, Gujranwala",Petrol,134943,142500,34071822.07,-9
+2025-02-01,"Highway, Hyderabad",Diesel,78348,82200,20988982.77,4
+2025-02-01,"Highway, Hyderabad",Hi-Octane,12484,13000,3798102.83,-4
+2025-02-01,"Highway, Hyderabad",Petrol,108293,112500,27349235.32,4
+2025-02-01,"Main Road, Peshawar",Diesel,83394,87700,22340616.81,-9
+2025-02-01,"Main Road, Peshawar",Hi-Octane,13177,13800,4008541.55,4
+2025-02-01,"Main Road, Peshawar",Petrol,113927,120000,28770215.98,-21
+2025-02-01,"Multan Road, Lahore",Diesel,104629,109600,28029171.39,17
+2025-02-01,"Multan Road, Lahore",Hi-Octane,16273,17300,4950851.99,-1
+2025-02-01,"Multan Road, Lahore",Petrol,143923,150000,36339614.52,-42
+2025-02-01,"Ring Road, Lahore",Diesel,120859,126000,32377210.68,-1
+2025-02-01,"Ring Road, Lahore",Hi-Octane,18888,19900,5746220.25,-3
+2025-02-01,"Ring Road, Lahore",Petrol,165157,172500,41704906.43,-61
+2025-02-01,"Shahrah, Karachi",Diesel,127692,137000,34207834.83,28
+2025-02-01,"Shahrah, Karachi",Hi-Octane,20553,21600,6252724.20,0
+2025-02-01,"Shahrah, Karachi",Petrol,176617,187500,44595056.33,-10
+2025-02-01,"Susan Road, Faisalabad",Diesel,94730,98600,25377719.49,-28
+2025-02-01,"Susan Road, Faisalabad",Hi-Octane,15101,15600,4594169.20,-6
+2025-02-01,"Susan Road, Faisalabad",Petrol,129578,135000,32719937.47,83
+2025-03-01,"Bypass, Multan",Diesel,101544,103100,27452292.19,-13
+2025-03-01,"Bypass, Multan",Hi-Octane,15905,16300,4747885.05,-2
+2025-03-01,"Bypass, Multan",Petrol,138310,141100,34307341.05,-51
+2025-03-01,"Canal Road, Lahore",Diesel,154349,157700,41724086.11,-53
+2025-03-01,"Canal Road, Lahore",Hi-Octane,25033,24900,7472733.52,-7
+2025-03-01,"Canal Road, Lahore",Petrol,216775,215800,53767928.40,-36
+2025-03-01,"Expressway, Islamabad",Diesel,147555,145600,39891890.15,-35
+2025-03-01,"Expressway, Islamabad",Hi-Octane,22731,23000,6785890.45,0
+2025-03-01,"Expressway, Islamabad",Petrol,196726,199200,48795846.36,-2
+2025-03-01,"GT Road, Gujranwala",Diesel,114924,115300,31068683.34,-49
+2025-03-01,"GT Road, Gujranwala",Hi-Octane,17793,18200,5311958.17,8
+2025-03-01,"GT Road, Gujranwala",Petrol,156461,157700,38809974.21,22
+2025-03-01,"Highway, Hyderabad",Diesel,89026,91000,24067768.00,-4
+2025-03-01,"Highway, Hyderabad",Hi-Octane,14207,14400,4241283.51,-2
+2025-03-01,"Highway, Hyderabad",Petrol,122038,124500,30274851.03,16
+2025-03-01,"Main Road, Peshawar",Diesel,95872,97100,25918080.51,56
+2025-03-01,"Main Road, Peshawar",Hi-Octane,15235,15300,4548168.79,-1
+2025-03-01,"Main Road, Peshawar",Petrol,131155,132800,32534272.20,21
+2025-03-01,"Multan Road, Lahore",Diesel,119965,121300,32433393.01,-52
+2025-03-01,"Multan Road, Lahore",Hi-Octane,18918,19200,5647077.01,-6
+2025-03-01,"Multan Road, Lahore",Petrol,163640,166000,40591171.65,-19
+2025-03-01,"Ring Road, Lahore",Diesel,141130,139500,38155789.03,107
+2025-03-01,"Ring Road, Lahore",Hi-Octane,21819,22000,6513633.37,1
+2025-03-01,"Ring Road, Lahore",Petrol,190478,190900,47249593.23,-31
+2025-03-01,"Shahrah, Karachi",Diesel,148516,151700,40149548.07,15
+2025-03-01,"Shahrah, Karachi",Hi-Octane,23792,23900,7102273.79,3
+2025-03-01,"Shahrah, Karachi",Petrol,205279,207500,50916131.34,-82
+2025-03-01,"Susan Road, Faisalabad",Diesel,106756,109200,28860368.24,-8
+2025-03-01,"Susan Road, Faisalabad",Hi-Octane,17151,17200,5119932.65,1
+2025-03-01,"Susan Road, Faisalabad",Petrol,147985,149400,36705681.00,-12
+2025-04-01,"Bypass, Multan",Diesel,101280,99800,27128837.20,22
+2025-04-01,"Bypass, Multan",Hi-Octane,16278,15800,4850130.37,-4
+2025-04-01,"Bypass, Multan",Petrol,139669,136600,34523923.23,91
+2025-04-01,"Canal Road, Lahore",Diesel,152961,152600,40972405.66,30
+2025-04-01,"Canal Road, Lahore",Hi-Octane,24796,24100,7388444.11,5
+2025-04-01,"Canal Road, Lahore",Petrol,213719,208900,52828247.82,54
+2025-04-01,"Expressway, Islamabad",Diesel,145344,140900,38932730.64,67
+2025-04-01,"Expressway, Islamabad",Hi-Octane,22347,22200,6659044.61,-4
+2025-04-01,"Expressway, Islamabad",Petrol,197872,192800,48911005.53,174
+2025-04-01,"GT Road, Gujranwala",Diesel,113383,111500,30370778.18,62
+2025-04-01,"GT Road, Gujranwala",Hi-Octane,18029,17600,5372195.95,4
+2025-04-01,"GT Road, Gujranwala",Petrol,153639,152600,37977365.61,-108
+2025-04-01,"Highway, Hyderabad",Diesel,90670,88100,24287169.80,66
+2025-04-01,"Highway, Hyderabad",Hi-Octane,14135,13900,4211673.73,-5
+2025-04-01,"Highway, Hyderabad",Petrol,123620,120500,30557235.12,29
+2025-04-01,"Main Road, Peshawar",Diesel,95457,93900,25569124.62,13
+2025-04-01,"Main Road, Peshawar",Hi-Octane,15307,14800,4561212.72,3
+2025-04-01,"Main Road, Peshawar",Petrol,129243,128500,31946589.12,-12
+2025-04-01,"Multan Road, Lahore",Diesel,120157,117400,32185400.22,0
+2025-04-01,"Multan Road, Lahore",Hi-Octane,19266,18500,5740690.98,8
+2025-04-01,"Multan Road, Lahore",Petrol,165644,160700,40944513.63,-21
+2025-04-01,"Ring Road, Lahore",Diesel,137763,135000,36901441.38,4
+2025-04-01,"Ring Road, Lahore",Hi-Octane,21461,21300,6394799.40,10
+2025-04-01,"Ring Road, Lahore",Petrol,188553,184800,46607753.13,0
+2025-04-01,"Shahrah, Karachi",Diesel,148748,146800,39843973.28,13
+2025-04-01,"Shahrah, Karachi",Hi-Octane,24215,23200,7215731.10,5
+2025-04-01,"Shahrah, Karachi",Petrol,203314,200800,50255828.28,158
+2025-04-01,"Susan Road, Faisalabad",Diesel,106938,105700,28644159.88,-21
+2025-04-01,"Susan Road, Faisalabad",Hi-Octane,17317,16700,5160178.00,9
+2025-04-01,"Susan Road, Faisalabad",Petrol,147682,144600,36504881.25,83
+2025-05-01,"Bypass, Multan",Diesel,108731,103100,28951511.39,-12
+2025-05-01,"Bypass, Multan",Hi-Octane,17126,16300,5109989.28,-10
+2025-05-01,"Bypass, Multan",Petrol,148478,141100,36589779.79,-42
+2025-05-01,"Canal Road, Lahore",Diesel,163646,157700,43572270.14,14
+2025-05-01,"Canal Road, Lahore",Hi-Octane,26218,24900,7823752.52,-7
+2025-05-01,"Canal Road, Lahore",Petrol,223762,215800,55146424.39,-48
+2025-05-01,"Expressway, Islamabad",Diesel,154900,145600,41243482.60,21
+2025-05-01,"Expressway, Islamabad",Hi-Octane,24738,23000,7382253.48,-7
+2025-05-01,"Expressway, Islamabad",Petrol,212047,199200,52255955.24,32
+2025-05-01,"GT Road, Gujranwala",Diesel,121403,115300,32326125.47,-22
+2025-05-01,"GT Road, Gujranwala",Hi-Octane,18937,18200,5650452.46,-7
+2025-05-01,"GT Road, Gujranwala",Petrol,166433,157700,41015434.77,-48
+2025-05-01,"Highway, Hyderabad",Diesel,93972,91000,25022065.08,-44
+2025-05-01,"Highway, Hyderabad",Hi-Octane,15081,14400,4499850.26,-8
+2025-05-01,"Highway, Hyderabad",Petrol,129440,124500,31896970.08,-41
+2025-05-01,"Main Road, Peshawar",Diesel,99761,97100,26562965.69,-2
+2025-05-01,"Main Road, Peshawar",Hi-Octane,16359,15300,4881077.74,-4
+2025-05-01,"Main Road, Peshawar",Petrol,139866,132800,34467913.86,0
+2025-05-01,"Multan Road, Lahore",Diesel,127738,121300,34012424.02,-56
+2025-05-01,"Multan Road, Lahore",Hi-Octane,20094,19200,5996065.52,4
+2025-05-01,"Multan Road, Lahore",Petrol,176133,166000,43404015.76,19
+2025-05-01,"Ring Road, Lahore",Diesel,144754,139500,38542604.26,-35
+2025-05-01,"Ring Road, Lahore",Hi-Octane,22802,22000,6803934.28,-6
+2025-05-01,"Ring Road, Lahore",Petrol,199041,190900,49054344.40,92
+2025-05-01,"Shahrah, Karachi",Diesel,158553,151700,42216095.37,10
+2025-05-01,"Shahrah, Karachi",Hi-Octane,24782,23900,7394527.80,0
+2025-05-01,"Shahrah, Karachi",Petrol,218100,207500,53748846.73,-90
+2025-05-01,"Susan Road, Faisalabad",Diesel,115325,109200,30706863.65,5
+2025-05-01,"Susan Road, Faisalabad",Hi-Octane,18302,17200,5461366.88,9
+2025-05-01,"Susan Road, Faisalabad",Petrol,156107,149400,38469024.31,-4
+2025-06-01,"Bypass, Multan",Diesel,107212,99800,28679301.50,-10
+2025-06-01,"Bypass, Multan",Hi-Octane,16810,15800,5056084.00,1
+2025-06-01,"Bypass, Multan",Petrol,143174,136600,35704467.70,-44
+2025-06-01,"Canal Road, Lahore",Diesel,160483,152600,42920105.18,-63
+2025-06-01,"Canal Road, Lahore",Hi-Octane,25242,24100,7591723.80,1
+2025-06-01,"Canal Road, Lahore",Petrol,221197,208900,55158980.45,52
+2025-06-01,"Expressway, Islamabad",Diesel,149137,140900,39891455.66,4
+2025-06-01,"Expressway, Islamabad",Hi-Octane,23177,22200,6971313.05,17
+2025-06-01,"Expressway, Islamabad",Petrol,201234,192800,50183135.88,43
+2025-06-01,"GT Road, Gujranwala",Diesel,117227,111500,31353527.86,39
+2025-06-01,"GT Road, Gujranwala",Hi-Octane,18696,17600,5623287.15,5
+2025-06-01,"GT Road, Gujranwala",Petrol,160006,152600,39902497.52,74
+2025-06-01,"Highway, Hyderabad",Diesel,93644,88100,25046559.10,-16
+2025-06-01,"Highway, Hyderabad",Hi-Octane,14699,13900,4421176.10,1
+2025-06-01,"Highway, Hyderabad",Petrol,125660,120500,31334696.98,5
+2025-06-01,"Main Road, Peshawar",Diesel,99130,93900,26512413.26,-19
+2025-06-01,"Main Road, Peshawar",Hi-Octane,15712,14800,4725596.80,0
+2025-06-01,"Main Road, Peshawar",Petrol,136108,128500,33940965.68,-34
+2025-06-01,"Multan Road, Lahore",Diesel,124137,117400,33200387.64,16
+2025-06-01,"Multan Road, Lahore",Hi-Octane,19286,18500,5800879.40,-2
+2025-06-01,"Multan Road, Lahore",Petrol,167903,160700,41875423.39,0
+2025-06-01,"Ring Road, Lahore",Diesel,144491,135000,38651071.18,-78
+2025-06-01,"Ring Road, Lahore",Hi-Octane,22526,21300,6775266.65,-5
+2025-06-01,"Ring Road, Lahore",Petrol,195192,184800,48680565.84,-82
+2025-06-01,"Shahrah, Karachi",Diesel,153486,146800,41050047.96,-10
+2025-06-01,"Shahrah, Karachi",Hi-Octane,24485,23200,7363946.00,0
+2025-06-01,"Shahrah, Karachi",Petrol,209718,200800,52300977.12,-57
+2025-06-01,"Susan Road, Faisalabad",Diesel,111505,105700,29821748.00,-3
+2025-06-01,"Susan Road, Faisalabad",Hi-Octane,17950,16700,5398756.00,10
+2025-06-01,"Susan Road, Faisalabad",Petrol,155067,144600,38669514.51,-1
+2025-07-01,"Bypass, Multan",Diesel,106613,103100,28706291.12,-16
+2025-07-01,"Bypass, Multan",Hi-Octane,17511,16300,5251604.61,1
+2025-07-01,"Bypass, Multan",Petrol,150761,141100,38107193.66,57
+2025-07-01,"Canal Road, Lahore",Diesel,161777,157700,43552980.56,-91
+2025-07-01,"Canal Road, Lahore",Hi-Octane,26333,24900,7897375.21,4
+2025-07-01,"Canal Road, Lahore",Petrol,225686,215800,57041245.28,17
+2025-07-01,"Expressway, Islamabad",Diesel,154655,145600,41639028.74,-10
+2025-07-01,"Expressway, Islamabad",Hi-Octane,24078,23000,7221067.93,-1
+2025-07-01,"Expressway, Islamabad",Petrol,211282,199200,53412475.72,42
+2025-07-01,"GT Road, Gujranwala",Diesel,123143,115300,33157042.68,-6
+2025-07-01,"GT Road, Gujranwala",Hi-Octane,19523,18200,5855008.41,-9
+2025-07-01,"GT Road, Gujranwala",Petrol,164784,157700,41656354.30,19
+2025-07-01,"Highway, Hyderabad",Diesel,96226,91000,25905530.52,21
+2025-07-01,"Highway, Hyderabad",Hi-Octane,15094,14400,4526743.19,-3
+2025-07-01,"Highway, Hyderabad",Petrol,132374,124500,33462409.38,65
+2025-07-01,"Main Road, Peshawar",Diesel,101647,97100,27363646.16,27
+2025-07-01,"Main Road, Peshawar",Hi-Octane,16210,15300,4861432.55,-4
+2025-07-01,"Main Road, Peshawar",Petrol,139839,132800,35347971.40,69
+2025-07-01,"Multan Road, Lahore",Diesel,128319,121300,34550276.32,-15
+2025-07-01,"Multan Road, Lahore",Hi-Octane,20156,19200,6044863.29,5
+2025-07-01,"Multan Road, Lahore",Petrol,175360,166000,44322596.80,-4
+2025-07-01,"Ring Road, Lahore",Diesel,148843,139500,40073271.83,-5
+2025-07-01,"Ring Road, Lahore",Hi-Octane,22887,22000,6863887.29,0
+2025-07-01,"Ring Road, Lahore",Petrol,202641,190900,51226338.32,-68
+2025-07-01,"Shahrah, Karachi",Diesel,159098,151700,42831127.86,65
+2025-07-01,"Shahrah, Karachi",Hi-Octane,24971,23900,7488893.38,3
+2025-07-01,"Shahrah, Karachi",Petrol,213211,207500,53895247.22,-23
+2025-07-01,"Susan Road, Faisalabad",Diesel,117121,109200,31531128.86,21
+2025-07-01,"Susan Road, Faisalabad",Hi-Octane,18113,17200,5432139.39,2
+2025-07-01,"Susan Road, Faisalabad",Petrol,159525,149400,40321646.04,-8
+2025-08-01,"Bypass, Multan",Diesel,108190,103100,28838875.10,20
+2025-08-01,"Bypass, Multan",Hi-Octane,16894,16300,5028523.72,2
+2025-08-01,"Bypass, Multan",Petrol,146635,141100,37394294.85,39
+2025-08-01,"Canal Road, Lahore",Diesel,163707,157700,43637796.49,38
+2025-08-01,"Canal Road, Lahore",Hi-Octane,25506,24900,7591900.68,-12
+2025-08-01,"Canal Road, Lahore",Petrol,222981,215800,56861703.96,-25
+2025-08-01,"Expressway, Islamabad",Diesel,152002,145600,40518807.94,38
+2025-08-01,"Expressway, Islamabad",Hi-Octane,24165,23000,7192501.65,-11
+2025-08-01,"Expressway, Islamabad",Petrol,206113,199200,52562493.08,47
+2025-08-01,"GT Road, Gujranwala",Diesel,122139,115300,32557505.33,5
+2025-08-01,"GT Road, Gujranwala",Hi-Octane,18638,18200,5547608.39,4
+2025-08-01,"GT Road, Gujranwala",Petrol,162107,157700,41338925.87,58
+2025-08-01,"Highway, Hyderabad",Diesel,95874,91000,25556352.94,-6
+2025-08-01,"Highway, Hyderabad",Hi-Octane,14704,14400,4376606.62,2
+2025-08-01,"Highway, Hyderabad",Petrol,127498,124500,32510367.68,-1
+2025-08-01,"Main Road, Peshawar",Diesel,99395,97100,26495164.37,-27
+2025-08-01,"Main Road, Peshawar",Hi-Octane,16024,15300,4769561.17,-4
+2025-08-01,"Main Road, Peshawar",Petrol,137129,132800,34966412.89,30
+2025-08-01,"Multan Road, Lahore",Diesel,126336,121300,33676188.08,-25
+2025-08-01,"Multan Road, Lahore",Hi-Octane,19854,19200,5909478.12,-11
+2025-08-01,"Multan Road, Lahore",Petrol,171529,166000,43740833.14,-69
+2025-08-01,"Ring Road, Lahore",Diesel,147061,139500,39200585.35,-32
+2025-08-01,"Ring Road, Lahore",Hi-Octane,23122,22000,6882171.91,-3
+2025-08-01,"Ring Road, Lahore",Petrol,199008,190900,50745932.53,-16
+2025-08-01,"Shahrah, Karachi",Diesel,157664,151700,42028114.96,-20
+2025-08-01,"Shahrah, Karachi",Hi-Octane,25441,23900,7572444.43,-1
+2025-08-01,"Shahrah, Karachi",Petrol,216708,207500,55264264.28,41
+2025-08-01,"Susan Road, Faisalabad",Diesel,113776,109200,30328693.68,-5
+2025-08-01,"Susan Road, Faisalabad",Hi-Octane,18072,17200,5379040.71,1
+2025-08-01,"Susan Road, Faisalabad",Petrol,156701,149400,39956813.41,-60
+2025-09-01,"Bypass, Multan",Diesel,101558,99800,27227009.72,23
+2025-09-01,"Bypass, Multan",Hi-Octane,15810,15800,4711419.22,0
+2025-09-01,"Bypass, Multan",Petrol,138385,136600,35216251.80,67
+2025-09-01,"Canal Road, Lahore",Diesel,153909,152600,41259532.20,-58
+2025-09-01,"Canal Road, Lahore",Hi-Octane,24592,24100,7327933.04,9
+2025-09-01,"Canal Road, Lahore",Petrol,213696,208900,54382320.08,-92
+2025-09-01,"Expressway, Islamabad",Diesel,142233,140900,38129875.08,-66
+2025-09-01,"Expressway, Islamabad",Hi-Octane,22343,22200,6657780.87,4
+2025-09-01,"Expressway, Islamabad",Petrol,195499,192800,49750562.52,21
+2025-09-01,"GT Road, Gujranwala",Diesel,111829,111500,29981282.86,34
+2025-09-01,"GT Road, Gujranwala",Hi-Octane,17647,17600,5258811.67,3
+2025-09-01,"GT Road, Gujranwala",Petrol,155383,152600,39542232.84,-24
+2025-09-01,"Highway, Hyderabad",Diesel,89761,88100,24065310.82,-17
+2025-09-01,"Highway, Hyderabad",Hi-Octane,14113,13900,4205617.13,0
+2025-09-01,"Highway, Hyderabad",Petrol,121640,120500,30957389.20,-37
+2025-09-01,"Main Road, Peshawar",Diesel,95124,93900,25504655.70,-20
+2025-09-01,"Main Road, Peshawar",Hi-Octane,15043,14800,4482478.35,1
+2025-09-01,"Main Road, Peshawar",Petrol,127313,128500,32398123.24,28
+2025-09-01,"Multan Road, Lahore",Diesel,118102,117400,31664881.66,9
+2025-09-01,"Multan Road, Lahore",Hi-Octane,18677,18500,5565254.29,3
+2025-09-01,"Multan Road, Lahore",Petrol,164191,160700,41784558.68,84
+2025-09-01,"Ring Road, Lahore",Diesel,137056,135000,36742896.64,22
+2025-09-01,"Ring Road, Lahore",Hi-Octane,21321,21300,6353506.41,-2
+2025-09-01,"Ring Road, Lahore",Petrol,184155,184800,46864415.40,-107
+2025-09-01,"Shahrah, Karachi",Diesel,147786,146800,39620101.26,-16
+2025-09-01,"Shahrah, Karachi",Hi-Octane,23647,23200,7047419.59,1
+2025-09-01,"Shahrah, Karachi",Petrol,204091,200800,51936598.68,47
+2025-09-01,"Susan Road, Faisalabad",Diesel,108104,105700,28981041.50,25
+2025-09-01,"Susan Road, Faisalabad",Hi-Octane,16795,16700,5004325.79,3
+2025-09-01,"Susan Road, Faisalabad",Petrol,145910,144600,37132714.80,-4
+2025-10-01,"Bypass, Multan",Diesel,102393,103100,27896152.14,55
+2025-10-01,"Bypass, Multan",Hi-Octane,16561,16300,4935396.65,-2
+2025-10-01,"Bypass, Multan",Petrol,138676,141100,35531514.48,-40
+2025-10-01,"Canal Road, Lahore",Diesel,157157,157700,42817435.50,62
+2025-10-01,"Canal Road, Lahore",Hi-Octane,24876,24900,7413336.45,3
+2025-10-01,"Canal Road, Lahore",Petrol,209024,215800,53556023.22,-46
+2025-10-01,"Expressway, Islamabad",Diesel,143510,145600,39096234.30,78
+2025-10-01,"Expressway, Islamabad",Hi-Octane,22652,23000,6750688.63,-5
+2025-10-01,"Expressway, Islamabad",Petrol,195240,199200,50024227.14,23
+2025-10-01,"GT Road, Gujranwala",Diesel,114814,115300,31280756.64,-7
+2025-10-01,"GT Road, Gujranwala",Hi-Octane,18197,18200,5422870.93,0
+2025-10-01,"GT Road, Gujranwala",Petrol,156912,157700,40204207.08,-15
+2025-10-01,"Highway, Hyderabad",Diesel,88591,91000,24135599.58,1
+2025-10-01,"Highway, Hyderabad",Hi-Octane,13903,14400,4143265.55,1
+2025-10-01,"Highway, Hyderabad",Petrol,124380,124500,31869061.74,-31
+2025-10-01,"Main Road, Peshawar",Diesel,95056,97100,25898546.58,-8
+2025-10-01,"Main Road, Peshawar",Hi-Octane,15124,15300,4507241.69,-1
+2025-10-01,"Main Road, Peshawar",Petrol,131461,132800,33682890.45,-10
+2025-10-01,"Multan Road, Lahore",Diesel,120224,121300,32752832.40,9
+2025-10-01,"Multan Road, Lahore",Hi-Octane,19003,19200,5663060.84,5
+2025-10-01,"Multan Road, Lahore",Petrol,161502,166000,41380180.47,-62
+2025-10-01,"Ring Road, Lahore",Diesel,139166,139500,37912243.86,-25
+2025-10-01,"Ring Road, Lahore",Hi-Octane,21614,22000,6441414.37,-6
+2025-10-01,"Ring Road, Lahore",Petrol,189502,190900,48554301.45,-11
+2025-10-01,"Shahrah, Karachi",Diesel,149566,151700,40746361.26,30
+2025-10-01,"Shahrah, Karachi",Hi-Octane,23602,23900,7033752.20,-4
+2025-10-01,"Shahrah, Karachi",Petrol,208163,207500,53334884.40,87
+2025-10-01,"Susan Road, Faisalabad",Diesel,110095,109200,29993193.14,0
+2025-10-01,"Susan Road, Faisalabad",Hi-Octane,16740,17200,4988638.26,2
+2025-10-01,"Susan Road, Faisalabad",Petrol,146196,149400,37458480.51,43
+2025-11-01,"Bypass, Multan",Diesel,97083,99800,26478476.13,15
+2025-11-01,"Bypass, Multan",Hi-Octane,15539,15800,4596547.29,0
+2025-11-01,"Bypass, Multan",Petrol,133123,136600,34031033.97,-6
+2025-11-01,"Canal Road, Lahore",Diesel,148242,152600,40430961.12,-63
+2025-11-01,"Canal Road, Lahore",Hi-Octane,23573,24100,6973397.33,12
+2025-11-01,"Canal Road, Lahore",Petrol,204733,208900,52339724.47,82
+2025-11-01,"Expressway, Islamabad",Diesel,134985,140900,36815814.60,27
+2025-11-01,"Expressway, Islamabad",Hi-Octane,21485,22200,6355506.11,-5
+2025-11-01,"Expressway, Islamabad",Petrol,189366,192800,48407797.84,-116
+2025-11-01,"GT Road, Gujranwala",Diesel,110601,111500,30165808.86,-39
+2025-11-01,"GT Road, Gujranwala",Hi-Octane,16949,17600,5013580.21,-1
+2025-11-01,"GT Road, Gujranwala",Petrol,149450,152600,38204265.70,-97
+2025-11-01,"Highway, Hyderabad",Diesel,85227,88100,23244411.72,0
+2025-11-01,"Highway, Hyderabad",Hi-Octane,13474,13900,3985744.44,-1
+2025-11-01,"Highway, Hyderabad",Petrol,117319,120500,29991357.01,60
+2025-11-01,"Main Road, Peshawar",Diesel,90948,93900,24805393.53,-39
+2025-11-01,"Main Road, Peshawar",Hi-Octane,14589,14800,4315318.33,-1
+2025-11-01,"Main Road, Peshawar",Petrol,123067,128500,31461360.73,-23
+2025-11-01,"Multan Road, Lahore",Diesel,112541,117400,30694533.01,-6
+2025-11-01,"Multan Road, Lahore",Hi-Octane,18118,18500,5359874.34,-1
+2025-11-01,"Multan Road, Lahore",Petrol,154737,160700,39556556.53,37
+2025-11-01,"Ring Road, Lahore",Diesel,134123,135000,36580919.53,-14
+2025-11-01,"Ring Road, Lahore",Hi-Octane,20564,21300,6082338.54,-4
+2025-11-01,"Ring Road, Lahore",Petrol,178854,184800,45723878.46,-32
+2025-11-01,"Shahrah, Karachi",Diesel,142341,146800,38822014.26,7
+2025-11-01,"Shahrah, Karachi",Hi-Octane,22849,23200,6759102.89,-14
+2025-11-01,"Shahrah, Karachi",Petrol,191986,200800,49080058.94,66
+2025-11-01,"Susan Road, Faisalabad",Diesel,103315,105700,28178424.65,-2
+2025-11-01,"Susan Road, Faisalabad",Hi-Octane,16380,16700,4845104.18,-4
+2025-11-01,"Susan Road, Faisalabad",Petrol,143549,144600,36696929.41,12
+2025-12-01,"Bypass, Multan",Diesel,99190,103100,27263182.92,5
+2025-12-01,"Bypass, Multan",Hi-Octane,15718,16300,4625758.50,-4
+2025-12-01,"Bypass, Multan",Petrol,133063,141100,34390819.18,-6
+2025-12-01,"Canal Road, Lahore",Diesel,151399,157700,41613396.38,-25
+2025-12-01,"Canal Road, Lahore",Hi-Octane,23919,24900,7039196.55,5
+2025-12-01,"Canal Road, Lahore",Petrol,206800,215800,53448544.34,-26
+2025-12-01,"Expressway, Islamabad",Diesel,139381,145600,38310144.74,66
+2025-12-01,"Expressway, Islamabad",Hi-Octane,22189,23000,6530058.65,-20
+2025-12-01,"Expressway, Islamabad",Petrol,191339,199200,49452545.93,-7
+2025-12-01,"GT Road, Gujranwala",Diesel,110671,115300,30418900.78,-7
+2025-12-01,"GT Road, Gujranwala",Hi-Octane,17607,18200,5181512.75,0
+2025-12-01,"GT Road, Gujranwala",Petrol,151294,157700,39102739.66,-8
+2025-12-01,"Highway, Hyderabad",Diesel,87804,91000,24133661.92,37
+2025-12-01,"Highway, Hyderabad",Hi-Octane,13634,14400,4012328.14,2
+2025-12-01,"Highway, Hyderabad",Petrol,120109,124500,31042794.67,-27
+2025-12-01,"Main Road, Peshawar",Diesel,91290,97100,25091939.08,17
+2025-12-01,"Main Road, Peshawar",Hi-Octane,14720,15300,4332149.36,-6
+2025-12-01,"Main Road, Peshawar",Petrol,129935,132800,33582364.16,-38
+2025-12-01,"Multan Road, Lahore",Diesel,116885,121300,32126936.58,40
+2025-12-01,"Multan Road, Lahore",Hi-Octane,18015,19200,5301713.59,3
+2025-12-01,"Multan Road, Lahore",Petrol,157071,166000,40595823.91,21
+2025-12-01,"Ring Road, Lahore",Diesel,134909,139500,37080842.58,42
+2025-12-01,"Ring Road, Lahore",Hi-Octane,21310,22000,6271265.86,0
+2025-12-01,"Ring Road, Lahore",Petrol,181667,190900,46952788.75,-92
+2025-12-01,"Shahrah, Karachi",Diesel,147000,151700,40404240.48,43
+2025-12-01,"Shahrah, Karachi",Hi-Octane,22968,23900,6759230.00,0
+2025-12-01,"Shahrah, Karachi",Petrol,200441,207500,51805018.15,-38
+2025-12-01,"Susan Road, Faisalabad",Diesel,105918,109200,29112478.44,15
+2025-12-01,"Susan Road, Faisalabad",Hi-Octane,16723,17200,4921538.67,1
+2025-12-01,"Susan Road, Faisalabad",Petrol,145238,149400,37537508.81,23
+2026-01-01,"Bypass, Multan",Diesel,101875,103100,27584647.76,16
+2026-01-01,"Bypass, Multan",Hi-Octane,15910,16300,4694406.50,1
+2026-01-01,"Bypass, Multan",Petrol,138889,141100,35769178.83,-90
+2026-01-01,"Canal Road, Lahore",Diesel,157251,157700,42578883.78,0
+2026-01-01,"Canal Road, Lahore",Hi-Octane,24189,24900,7137371.37,2
+2026-01-01,"Canal Road, Lahore",Petrol,209997,215800,54081750.15,-49
+2026-01-01,"Expressway, Islamabad",Diesel,140912,145600,38155037.44,13
+2026-01-01,"Expressway, Islamabad",Hi-Octane,22727,23000,6705862.36,0
+2026-01-01,"Expressway, Islamabad",Petrol,194977,199200,50214590.91,-23
+2026-01-01,"GT Road, Gujranwala",Diesel,112076,115300,30345218.32,19
+2026-01-01,"GT Road, Gujranwala",Hi-Octane,17641,18200,5205105.08,1
+2026-01-01,"GT Road, Gujranwala",Petrol,155479,157700,40042385.49,-8
+2026-01-01,"Highway, Hyderabad",Diesel,89494,91000,24231353.12,26
+2026-01-01,"Highway, Hyderabad",Hi-Octane,13940,14400,4113145.45,1
+2026-01-01,"Highway, Hyderabad",Petrol,122686,124500,31596437.22,34
+2026-01-01,"Main Road, Peshawar",Diesel,94266,97100,25522622.82,-45
+2026-01-01,"Main Road, Peshawar",Hi-Octane,14749,15300,4351916.72,4
+2026-01-01,"Main Road, Peshawar",Petrol,130305,132800,33559022.91,-60
+2026-01-01,"Multan Road, Lahore",Diesel,119235,121300,32285415.39,27
+2026-01-01,"Multan Road, Lahore",Hi-Octane,18690,19200,5514760.20,3
+2026-01-01,"Multan Road, Lahore",Petrol,160163,166000,41248552.41,-79
+2026-01-01,"Ring Road, Lahore",Diesel,137694,139500,37283010.45,7
+2026-01-01,"Ring Road, Lahore",Hi-Octane,21228,22000,6263643.99,2
+2026-01-01,"Ring Road, Lahore",Petrol,186665,190900,48073411.47,44
+2026-01-01,"Shahrah, Karachi",Diesel,146847,151700,39759902.97,6
+2026-01-01,"Shahrah, Karachi",Hi-Octane,23348,23900,6889146.19,6
+2026-01-01,"Shahrah, Karachi",Petrol,207279,207500,53383073.25,53
+2026-01-01,"Susan Road, Faisalabad",Diesel,106641,109200,28873811.43,-15
+2026-01-01,"Susan Road, Faisalabad",Hi-Octane,17148,17200,5059797.09,2
+2026-01-01,"Susan Road, Faisalabad",Petrol,146699,149400,37780897.29,60
+2026-02-01,"Bypass, Multan",Diesel,93695,93200,25154251.55,10
+2026-02-01,"Bypass, Multan",Hi-Octane,15013,14700,4497869.97,6
+2026-02-01,"Bypass, Multan",Petrol,128947,127500,33481658.37,48
+2026-02-01,"Canal Road, Lahore",Diesel,144572,142500,38812713.65,6
+2026-02-01,"Canal Road, Lahore",Hi-Octane,22544,22500,6754087.96,-1
+2026-02-01,"Canal Road, Lahore",Petrol,195926,195000,50872486.26,-1
+2026-02-01,"Expressway, Islamabad",Diesel,129765,131500,34837352.85,56
+2026-02-01,"Expressway, Islamabad",Hi-Octane,20818,20800,6237037.62,-5
+2026-02-01,"Expressway, Islamabad",Petrol,183095,180000,47541280.95,-19
+2026-02-01,"GT Road, Gujranwala",Diesel,104221,104100,27979420.75,-37
+2026-02-01,"GT Road, Gujranwala",Hi-Octane,16568,16400,4963732.52,4
+2026-02-01,"GT Road, Gujranwala",Petrol,142286,142500,36944514.95,49
+2026-02-01,"Highway, Hyderabad",Diesel,81476,82200,21872770.85,32
+2026-02-01,"Highway, Hyderabad",Hi-Octane,12957,13000,3881888.53,5
+2026-02-01,"Highway, Hyderabad",Petrol,111197,112500,28872410.10,-14
+2026-02-01,"Main Road, Peshawar",Diesel,87733,87700,23553505.15,-8
+2026-02-01,"Main Road, Peshawar",Hi-Octane,13849,13800,4149127.01,-3
+2026-02-01,"Main Road, Peshawar",Petrol,117376,120000,30475128.67,-14
+2026-02-01,"Multan Road, Lahore",Diesel,109563,109600,29415188.10,-39
+2026-02-01,"Multan Road, Lahore",Hi-Octane,17040,17300,5105169.00,-4
+2026-02-01,"Multan Road, Lahore",Petrol,150013,150000,38951544.36,-76
+2026-02-01,"Ring Road, Lahore",Diesel,126151,126000,33868891.75,-26
+2026-02-01,"Ring Road, Lahore",Hi-Octane,19915,19900,5966465.35,-5
+2026-02-01,"Ring Road, Lahore",Petrol,173385,172500,45020081.35,-32
+2026-02-01,"Shahrah, Karachi",Diesel,135587,137000,36401987.45,-15
+2026-02-01,"Shahrah, Karachi",Hi-Octane,22156,21600,6637879.64,3
+2026-02-01,"Shahrah, Karachi",Petrol,185750,187500,48230266.17,147
+2026-02-01,"Susan Road, Faisalabad",Diesel,96461,98600,25898184.65,71
+2026-02-01,"Susan Road, Faisalabad",Hi-Octane,15342,15600,4596404.98,-4
+2026-02-01,"Susan Road, Faisalabad",Petrol,135986,135000,35309294.50,34
+2026-03-01,"Bypass, Multan",Diesel,108303,103100,29373511.41,-41
+2026-03-01,"Bypass, Multan",Hi-Octane,16453,16300,4899249.89,7
+2026-03-01,"Bypass, Multan",Petrol,144010,141100,37808266.88,12
+2026-03-01,"Canal Road, Lahore",Diesel,159424,157700,43239668.29,19
+2026-03-01,"Canal Road, Lahore",Hi-Octane,25831,24900,7691764.58,1
+2026-03-01,"Canal Road, Lahore",Petrol,221188,215800,58070398.52,70
+2026-03-01,"Expressway, Islamabad",Diesel,151953,145600,41210404.68,-23
+2026-03-01,"Expressway, Islamabad",Hi-Octane,23512,23000,7000990.66,5
+2026-03-01,"Expressway, Islamabad",Petrol,207130,199200,54379045.80,-16
+2026-03-01,"GT Road, Gujranwala",Diesel,119792,115300,32488637.48,-18
+2026-03-01,"GT Road, Gujranwala",Hi-Octane,18982,18200,5652248.06,3
+2026-03-01,"GT Road, Gujranwala",Petrol,159678,157700,41923972.88,61
+2026-03-01,"Highway, Hyderabad",Diesel,93267,91000,25295017.77,5
+2026-03-01,"Highway, Hyderabad",Hi-Octane,14644,14400,4360644.67,-8
+2026-03-01,"Highway, Hyderabad",Petrol,127898,124500,33577357.68,-2
+2026-03-01,"Main Road, Peshawar",Diesel,99848,97100,27077936.90,37
+2026-03-01,"Main Road, Peshawar",Hi-Octane,15642,15300,4657773.56,-7
+2026-03-01,"Main Road, Peshawar",Petrol,139136,132800,36529582.08,-17
+2026-03-01,"Multan Road, Lahore",Diesel,126718,121300,34365456.79,-61
+2026-03-01,"Multan Road, Lahore",Hi-Octane,19761,19200,5884033.03,-11
+2026-03-01,"Multan Road, Lahore",Petrol,171068,166000,44911318.44,-27
+2026-03-01,"Ring Road, Lahore",Diesel,144194,139500,39106389.65,-12
+2026-03-01,"Ring Road, Lahore",Hi-Octane,23368,22000,6958211.69,-17
+2026-03-01,"Ring Road, Lahore",Petrol,196809,190900,51673046.74,-21
+2026-03-01,"Shahrah, Karachi",Diesel,155577,151700,42193000.14,-48
+2026-03-01,"Shahrah, Karachi",Hi-Octane,24691,23900,7352248.23,3
+2026-03-01,"Shahrah, Karachi",Petrol,218339,207500,57320705.26,-67
+2026-03-01,"Susan Road, Faisalabad",Diesel,113479,109200,30776156.20,-31
+2026-03-01,"Susan Road, Faisalabad",Hi-Octane,17540,17200,5222931.25,2
+2026-03-01,"Susan Road, Faisalabad",Petrol,151649,149400,39814319.46,-46
+2026-04-01,"Bypass, Multan",Diesel,107103,99800,29128513.08,41
+2026-04-01,"Bypass, Multan",Hi-Octane,17031,15800,5127535.43,1
+2026-04-01,"Bypass, Multan",Petrol,145570,136600,39116218.86,-31
+2026-04-01,"Canal Road, Lahore",Diesel,164352,152600,44698680.32,-29
+2026-04-01,"Canal Road, Lahore",Hi-Octane,24877,24100,7488102.01,0
+2026-04-01,"Canal Road, Lahore",Petrol,221985,208900,59648820.24,135
+2026-04-01,"Expressway, Islamabad",Diesel,150345,140900,40889015.40,-29
+2026-04-01,"Expressway, Islamabad",Hi-Octane,23815,22200,7169228.95,-6
+2026-04-01,"Expressway, Islamabad",Petrol,205292,192800,55163638.84,129
+2026-04-01,"GT Road, Gujranwala",Diesel,119209,111500,32420298.44,16
+2026-04-01,"GT Road, Gujranwala",Hi-Octane,18768,17600,5650149.04,2
+2026-04-01,"GT Road, Gujranwala",Petrol,163644,152600,43971468.56,25
+2026-04-01,"Highway, Hyderabad",Diesel,93724,88100,25488807.04,-6
+2026-04-01,"Highway, Hyderabad",Hi-Octane,14832,13900,4464572.96,6
+2026-04-01,"Highway, Hyderabad",Petrol,129414,120500,34774798.12,-17
+2026-04-01,"Main Road, Peshawar",Diesel,102540,93900,27886527.20,4
+2026-04-01,"Main Road, Peshawar",Hi-Octane,15917,14800,4792013.21,-6
+2026-04-01,"Main Road, Peshawar",Petrol,136078,128500,36565100.26,72
+2026-04-01,"Multan Road, Lahore",Diesel,124099,117400,33750496.44,-6
+2026-04-01,"Multan Road, Lahore",Hi-Octane,19671,18500,5920958.83,5
+2026-04-01,"Multan Road, Lahore",Petrol,170790,160700,45893370.88,-1
+2026-04-01,"Ring Road, Lahore",Diesel,143570,135000,39045705.20,-35
+2026-04-01,"Ring Road, Lahore",Hi-Octane,23108,21300,6956642.04,12
+2026-04-01,"Ring Road, Lahore",Petrol,199058,184800,53490145.56,73
+2026-04-01,"Shahrah, Karachi",Diesel,155405,146800,42265030.60,-45
+2026-04-01,"Shahrah, Karachi",Hi-Octane,24587,23200,7401544.31,-4
+2026-04-01,"Shahrah, Karachi",Petrol,212805,200800,57181313.48,-22
+2026-04-01,"Susan Road, Faisalabad",Diesel,112855,105700,30693063.00,13
+2026-04-01,"Susan Road, Faisalabad",Hi-Octane,17542,16700,5280732.86,0
+2026-04-01,"Susan Road, Faisalabad",Petrol,154164,144600,41425824.46,3
+2026-05-01,"Bypass, Multan",Diesel,113892,103100,31221103.73,16
+2026-05-01,"Bypass, Multan",Hi-Octane,17848,16300,5462636.88,4
+2026-05-01,"Bypass, Multan",Petrol,154112,141100,41099454.76,1
+2026-05-01,"Canal Road, Lahore",Diesel,175761,157700,48181718.74,54
+2026-05-01,"Canal Road, Lahore",Hi-Octane,27259,24900,8343840.49,3
+2026-05-01,"Canal Road, Lahore",Petrol,239484,215800,63865279.12,-29
+2026-05-01,"Expressway, Islamabad",Diesel,160572,145600,44017122.06,-14
+2026-05-01,"Expressway, Islamabad",Hi-Octane,25417,23000,7780153.37,13
+2026-05-01,"Expressway, Islamabad",Petrol,221195,199200,58983028.04,63
+2026-05-01,"GT Road, Gujranwala",Diesel,127898,115300,35060392.12,9
+2026-05-01,"GT Road, Gujranwala",Hi-Octane,20243,18200,6195803.33,-1
+2026-05-01,"GT Road, Gujranwala",Petrol,175264,157700,46736991.68,5
+2026-05-01,"Highway, Hyderabad",Diesel,101936,91000,27943578.60,1
+2026-05-01,"Highway, Hyderabad",Hi-Octane,15711,14400,4808921.41,-3
+2026-05-01,"Highway, Hyderabad",Petrol,137342,124500,36625395.16,-13
+2026-05-01,"Main Road, Peshawar",Diesel,107407,97100,29443796.87,54
+2026-05-01,"Main Road, Peshawar",Hi-Octane,16707,15300,5113689.57,-9
+2026-05-01,"Main Road, Peshawar",Petrol,149765,132800,39936819.20,-23
+2026-05-01,"Multan Road, Lahore",Diesel,134034,121300,36742771.60,30
+2026-05-01,"Multan Road, Lahore",Hi-Octane,21039,19200,6439605.19,7
+2026-05-01,"Multan Road, Lahore",Petrol,184186,166000,49116625.20,-30
+2026-05-01,"Ring Road, Lahore",Diesel,154668,139500,42398824.38,10
+2026-05-01,"Ring Road, Lahore",Hi-Octane,24298,22000,7437115.18,3
+2026-05-01,"Ring Road, Lahore",Petrol,213519,190900,56941355.80,67
+2026-05-01,"Shahrah, Karachi",Diesel,168605,151700,46219370.06,-8
+2026-05-01,"Shahrah, Karachi",Hi-Octane,26294,23900,8048190.34,3
+2026-05-01,"Shahrah, Karachi",Petrol,232491,207500,61998911.88,-4
+2026-05-01,"Susan Road, Faisalabad",Diesel,120460,109200,33021219.48,63
+2026-05-01,"Susan Road, Faisalabad",Hi-Octane,18723,17200,5730952.23,-2
+2026-05-01,"Susan Road, Faisalabad",Petrol,163833,149400,43687685.52,61
+2026-06-01,"Bypass, Multan",Diesel,112374,99800,30887485.56,-12
+2026-06-01,"Bypass, Multan",Hi-Octane,17709,15800,5480740.78,-5
+2026-06-01,"Bypass, Multan",Petrol,155757,136600,41969854.70,-35
+2026-06-01,"Canal Road, Lahore",Diesel,168123,152600,46211487.93,106
+2026-06-01,"Canal Road, Lahore",Hi-Octane,26696,24100,8261410.50,-1
+2026-06-01,"Canal Road, Lahore",Petrol,229902,208900,61941174.42,-35
+2026-06-01,"Expressway, Islamabad",Diesel,157897,140900,43400735.55,-21
+2026-06-01,"Expressway, Islamabad",Hi-Octane,24779,22200,7668757.30,0
+2026-06-01,"Expressway, Islamabad",Petrol,215406,192800,58040602.97,94
+2026-06-01,"GT Road, Gujranwala",Diesel,122957,111500,33796174.59,31
+2026-06-01,"GT Road, Gujranwala",Hi-Octane,19695,17600,6095710.22,3
+2026-06-01,"GT Road, Gujranwala",Petrol,170879,152600,46038708.09,73
+2026-06-01,"Highway, Hyderabad",Diesel,98132,88100,26971591.32,-18
+2026-06-01,"Highway, Hyderabad",Hi-Octane,15623,13900,4834949.77,-4
+2026-06-01,"Highway, Hyderabad",Petrol,134338,120500,36193647.13,32
+2026-06-01,"Main Road, Peshawar",Diesel,105129,93900,28894069.17,-34
+2026-06-01,"Main Road, Peshawar",Hi-Octane,16334,14800,5054998.06,11
+2026-06-01,"Main Road, Peshawar",Petrol,144603,128500,38959931.97,-25
+2026-06-01,"Multan Road, Lahore",Diesel,130398,117400,35840179.98,52
+2026-06-01,"Multan Road, Lahore",Hi-Octane,20193,18500,6249227.39,2
+2026-06-01,"Multan Road, Lahore",Petrol,180915,160700,48748038.80,-16
+2026-06-01,"Ring Road, Lahore",Diesel,149076,135000,40974389.28,15
+2026-06-01,"Ring Road, Lahore",Hi-Octane,23681,21300,7328637.64,-6
+2026-06-01,"Ring Road, Lahore",Petrol,203946,184800,54949118.15,91
+2026-06-01,"Shahrah, Karachi",Diesel,163582,146800,44964334.62,35
+2026-06-01,"Shahrah, Karachi",Hi-Octane,25278,23200,7822883.35,7
+2026-06-01,"Shahrah, Karachi",Petrol,220822,200800,59498977.91,92
+2026-06-01,"Susan Road, Faisalabad",Diesel,116826,105700,32111539.02,59
+2026-06-01,"Susan Road, Faisalabad",Hi-Octane,18348,16700,5678316.69,3
+2026-06-01,"Susan Road, Faisalabad",Petrol,161488,144600,43503403.59,38
+2026-07-01,"Bypass, Multan",Diesel,115625,103100,31616589.73,-24
+2026-07-01,"Bypass, Multan",Hi-Octane,17805,16300,5448320.01,-4
+2026-07-01,"Bypass, Multan",Petrol,157309,141100,42515794.44,-11
+2026-07-01,"Canal Road, Lahore",Diesel,175608,157700,48018847.84,-51
+2026-07-01,"Canal Road, Lahore",Hi-Octane,27430,24900,8393722.57,-5
+2026-07-01,"Canal Road, Lahore",Petrol,242263,215800,65479784.98,-7
+2026-07-01,"Expressway, Islamabad",Diesel,159092,145600,43502314.68,10
+2026-07-01,"Expressway, Islamabad",Hi-Octane,25672,23000,7855443.73,-14
+2026-07-01,"Expressway, Islamabad",Petrol,221907,199200,59977614.72,9
+2026-07-01,"GT Road, Gujranwala",Diesel,126979,115300,34720684.71,18
+2026-07-01,"GT Road, Gujranwala",Hi-Octane,20042,18200,6132770.37,-4
+2026-07-01,"GT Road, Gujranwala",Petrol,175313,157700,47384930.88,2
+2026-07-01,"Highway, Hyderabad",Diesel,100729,91000,27543159.81,40
+2026-07-01,"Highway, Hyderabad",Hi-Octane,15890,14400,4862023.28,10
+2026-07-01,"Highway, Hyderabad",Petrol,136111,124500,36787259.06,12
+2026-07-01,"Main Road, Peshawar",Diesel,106889,97100,29227821.25,6
+2026-07-01,"Main Road, Peshawar",Hi-Octane,16812,15300,5144661.23,10
+2026-07-01,"Main Road, Peshawar",Petrol,145708,132800,39384124.58,-11
+2026-07-01,"Multan Road, Lahore",Diesel,136798,121300,37405876.46,67
+2026-07-01,"Multan Road, Lahore",Hi-Octane,20940,19200,6407712.04,-1
+2026-07-01,"Multan Road, Lahore",Petrol,182413,166000,49300685.98,115
+2026-07-01,"Ring Road, Lahore",Diesel,154515,139500,42251101.11,-6
+2026-07-01,"Ring Road, Lahore",Hi-Octane,24582,22000,7521968.72,0
+2026-07-01,"Ring Road, Lahore",Petrol,211712,190900,57221662.32,41
+2026-07-01,"Shahrah, Karachi",Diesel,166488,151700,45523842.56,65
+2026-07-01,"Shahrah, Karachi",Hi-Octane,26601,23900,8140392.96,-3
+2026-07-01,"Shahrah, Karachi",Petrol,227784,207500,61563874.64,46
+2026-07-01,"Susan Road, Faisalabad",Diesel,87877,109200,24029722.33,-2
+2026-07-01,"Susan Road, Faisalabad",Hi-Octane,13702,17200,4192804.52,3
+2026-07-01,"Susan Road, Faisalabad",Petrol,119024,149400,32169788.74,10
+2026-08-01,"Bypass, Multan",Diesel,111949,103100,30386063.26,34
+2026-08-01,"Bypass, Multan",Hi-Octane,17517,16300,5306578.66,-3
+2026-08-01,"Bypass, Multan",Petrol,153529,141100,41275821.90,-52
+2026-08-01,"Canal Road, Lahore",Diesel,173881,157700,47192730.88,-57
+2026-08-01,"Canal Road, Lahore",Hi-Octane,27286,24900,8265926.68,4
+2026-08-01,"Canal Road, Lahore",Petrol,231272,215800,62181412.46,4
+2026-08-01,"Expressway, Islamabad",Diesel,161820,145600,43916799.60,-17
+2026-08-01,"Expressway, Islamabad",Hi-Octane,25369,23000,7685209.78,-4
+2026-08-01,"Expressway, Islamabad",Petrol,214314,199200,57612770.77,8
+2026-08-01,"GT Road, Gujranwala",Diesel,124313,115300,33741161.48,1
+2026-08-01,"GT Road, Gujranwala",Hi-Octane,19582,18200,5931662.36,7
+2026-08-01,"GT Road, Gujranwala",Petrol,174582,157700,46932864.82,42
+2026-08-01,"Highway, Hyderabad",Diesel,102381,91000,27786512.04,-1834
+2026-08-01,"Highway, Hyderabad",Hi-Octane,15478,14400,4688819.16,0
+2026-08-01,"Highway, Hyderabad",Petrol,135556,124500,36444514.45,-6
+2026-08-01,"Main Road, Peshawar",Diesel,105458,97100,28622281.34,-4
+2026-08-01,"Main Road, Peshawar",Hi-Octane,16566,15300,5018947.80,-5
+2026-08-01,"Main Road, Peshawar",Petrol,141411,132800,38016914.94,-53
+2026-08-01,"Multan Road, Lahore",Diesel,132339,121300,35917016.16,3
+2026-08-01,"Multan Road, Lahore",Hi-Octane,20969,19200,6352365.30,1
+2026-08-01,"Multan Road, Lahore",Petrol,179340,166000,48213218.27,77
+2026-08-01,"Ring Road, Lahore",Diesel,148734,139500,40368500.46,-11
+2026-08-01,"Ring Road, Lahore",Hi-Octane,23847,22000,7223697.26,10
+2026-08-01,"Ring Road, Lahore",Petrol,208256,190900,55990036.43,-111
+2026-08-01,"Shahrah, Karachi",Diesel,163204,151700,44294903.02,-30
+2026-08-01,"Shahrah, Karachi",Hi-Octane,26385,23900,7992520.66,6
+2026-08-01,"Shahrah, Karachi",Petrol,223302,207500,60033325.69,-54
+2026-08-01,"Susan Road, Faisalabad",Diesel,83816,109200,22748008.46,9
+2026-08-01,"Susan Road, Faisalabad",Hi-Octane,13662,17200,4138969.24,1
+2026-08-01,"Susan Road, Faisalabad",Petrol,121943,149400,32783876.24,73
+2026-09-01,"Bypass, Multan",Diesel,107173,99800,29113030.01,-2
+2026-09-01,"Bypass, Multan",Hi-Octane,16801,15800,5096906.97,3
+2026-09-01,"Bypass, Multan",Petrol,143578,136600,39191930.88,39
+2026-09-01,"Canal Road, Lahore",Diesel,163216,152600,44337081.22,-14
+2026-09-01,"Canal Road, Lahore",Hi-Octane,25495,24100,7734395.35,1
+2026-09-01,"Canal Road, Lahore",Petrol,219240,208900,59842907.36,68
+2026-09-01,"Expressway, Islamabad",Diesel,147642,140900,40106199.91,7
+2026-09-01,"Expressway, Islamabad",Hi-Octane,23173,22200,7029980.93,3
+2026-09-01,"Expressway, Islamabad",Petrol,205247,192800,56022944.24,100
+2026-09-01,"GT Road, Gujranwala",Diesel,118291,111500,32133644.38,30
+2026-09-01,"GT Road, Gujranwala",Hi-Octane,18786,17600,5699106.42,7
+2026-09-01,"GT Road, Gujranwala",Petrol,162945,152600,44476431.44,-50
+2026-09-01,"Highway, Hyderabad",Diesel,94889,88100,25776068.01,-1693
+2026-09-01,"Highway, Hyderabad",Hi-Octane,14852,13900,4505659.72,-3
+2026-09-01,"Highway, Hyderabad",Petrol,126553,120500,34546987.76,18
+2026-09-01,"Main Road, Peshawar",Diesel,100065,93900,27182238.41,-26
+2026-09-01,"Main Road, Peshawar",Hi-Octane,15587,14800,4728659.31,-7
+2026-09-01,"Main Road, Peshawar",Petrol,135081,128500,36872727.92,-41
+2026-09-01,"Multan Road, Lahore",Diesel,120820,117400,32820421.52,32
+2026-09-01,"Multan Road, Lahore",Hi-Octane,19827,18500,6014900.75,3
+2026-09-01,"Multan Road, Lahore",Petrol,169348,160700,46225404.32,-31
+2026-09-01,"Ring Road, Lahore",Diesel,144683,135000,39301801.00,25
+2026-09-01,"Ring Road, Lahore",Hi-Octane,22205,21300,6736334.93,3
+2026-09-01,"Ring Road, Lahore",Petrol,198642,184800,54221119.68,-14
+2026-09-01,"Shahrah, Karachi",Diesel,156682,146800,42562509.69,-35
+2026-09-01,"Shahrah, Karachi",Hi-Octane,24063,23200,7299984.71,-6
+2026-09-01,"Shahrah, Karachi",Petrol,215061,200800,58704007.12,50
+2026-09-01,"Susan Road, Faisalabad",Diesel,81053,105700,22017738.29,9
+2026-09-01,"Susan Road, Faisalabad",Hi-Octane,12687,16700,3848856.39,1
+2026-09-01,"Susan Road, Faisalabad",Petrol,107672,144600,29389746.08,-26
+2026-10-01,"Bypass, Multan",Diesel,109621,103100,30064995.54,-11
+2026-10-01,"Bypass, Multan",Hi-Octane,16841,16300,5033980.30,0
+2026-10-01,"Bypass, Multan",Petrol,146985,141100,40139886.50,2
+2026-10-01,"Canal Road, Lahore",Diesel,161873,157700,44392473.46,73
+2026-10-01,"Canal Road, Lahore",Hi-Octane,26079,24900,7795883.70,10
+2026-10-01,"Canal Road, Lahore",Petrol,227404,215800,62102418.00,-35
+2026-10-01,"Expressway, Islamabad",Diesel,149933,145600,41119820.34,-13
+2026-10-01,"Expressway, Islamabad",Hi-Octane,23792,23000,7111567.66,13
+2026-10-01,"Expressway, Islamabad",Petrol,204811,199200,55931238.86,-42
+2026-10-01,"GT Road, Gujranwala",Diesel,118996,115300,32633091.04,-2
+2026-10-01,"GT Road, Gujranwala",Hi-Octane,18942,18200,5661914.82,4
+2026-10-01,"GT Road, Gujranwala",Petrol,164474,157700,44915295.60,-4
+2026-10-01,"Highway, Hyderabad",Diesel,93585,91000,25666308.58,-1652
+2026-10-01,"Highway, Hyderabad",Hi-Octane,14793,14400,4421792.76,10
+2026-10-01,"Highway, Hyderabad",Petrol,130017,124500,35506043.72,-43
+2026-10-01,"Main Road, Peshawar",Diesel,102155,97100,28016323.82,-33
+2026-10-01,"Main Road, Peshawar",Hi-Octane,15893,15300,4750560.72,-2
+2026-10-01,"Main Road, Peshawar",Petrol,138932,132800,37940898.38,9
+2026-10-01,"Multan Road, Lahore",Diesel,124420,121300,34120519.60,-29
+2026-10-01,"Multan Road, Lahore",Hi-Octane,20116,19200,6013243.78,-2
+2026-10-01,"Multan Road, Lahore",Petrol,168774,166000,46090469.74,-51
+2026-10-01,"Ring Road, Lahore",Diesel,146955,139500,40305339.42,20
+2026-10-01,"Ring Road, Lahore",Hi-Octane,23184,22000,6930065.00,7
+2026-10-01,"Ring Road, Lahore",Petrol,197783,190900,54012051.94,-39
+2026-10-01,"Shahrah, Karachi",Diesel,159510,151700,43744741.64,24
+2026-10-01,"Shahrah, Karachi",Hi-Octane,25002,23900,7473168.76,-1
+2026-10-01,"Shahrah, Karachi",Petrol,216405,207500,59096111.90,28
+2026-10-01,"Susan Road, Faisalabad",Diesel,82051,109200,22503321.34,22
+2026-10-01,"Susan Road, Faisalabad",Hi-Octane,12676,17200,3789109.28,-1
+2026-10-01,"Susan Road, Faisalabad",Petrol,110021,149400,30044926.52,-22
+2026-11-01,"Bypass, Multan",Diesel,100889,99800,27957877.06,7
+2026-11-01,"Bypass, Multan",Hi-Octane,15673,15800,4706354.88,2
+2026-11-01,"Bypass, Multan",Petrol,138546,136600,38063069.20,-35
+2026-11-01,"Canal Road, Lahore",Diesel,152934,152600,42380296.71,36
+2026-11-01,"Canal Road, Lahore",Hi-Octane,24490,24100,7354511.90,-5
+2026-11-01,"Canal Road, Lahore",Petrol,212383,208900,58345810.55,-108
+2026-11-01,"Expressway, Islamabad",Diesel,140733,140900,38999124.27,-73
+2026-11-01,"Expressway, Islamabad",Hi-Octane,23143,22200,6950680.58,-11
+2026-11-01,"Expressway, Islamabad",Petrol,195485,192800,53705863.50,-17
+2026-11-01,"GT Road, Gujranwala",Diesel,113029,111500,31322097.86,4
+2026-11-01,"GT Road, Gujranwala",Hi-Octane,17849,17600,5360389.44,7
+2026-11-01,"GT Road, Gujranwala",Petrol,154342,152600,42401890.00,-58
+2026-11-01,"Highway, Hyderabad",Diesel,89864,88100,24902799.31,-1631
+2026-11-01,"Highway, Hyderabad",Hi-Octane,13986,13900,4199865.66,-3
+2026-11-01,"Highway, Hyderabad",Petrol,121776,120500,33454372.95,-9
+2026-11-01,"Main Road, Peshawar",Diesel,94674,93900,26235736.41,14
+2026-11-01,"Main Road, Peshawar",Hi-Octane,15181,14800,4558904.86,1
+2026-11-01,"Main Road, Peshawar",Petrol,130999,128500,35988292.25,-38
+2026-11-01,"Multan Road, Lahore",Diesel,117016,117400,32426697.74,-4
+2026-11-01,"Multan Road, Lahore",Hi-Octane,18852,18500,5661224.12,0
+2026-11-01,"Multan Road, Lahore",Petrol,161446,160700,44353616.20,12
+2026-11-01,"Ring Road, Lahore",Diesel,136880,135000,37931466.40,-7
+2026-11-01,"Ring Road, Lahore",Hi-Octane,21447,21300,6440774.82,0
+2026-11-01,"Ring Road, Lahore",Petrol,187232,184800,51437633.25,41
+2026-11-01,"Shahrah, Karachi",Diesel,149368,146800,41392236.92,-46
+2026-11-01,"Shahrah, Karachi",Hi-Octane,23496,23200,7055898.76,5
+2026-11-01,"Shahrah, Karachi",Petrol,205443,200800,56439225.70,79
+2026-11-01,"Susan Road, Faisalabad",Diesel,79252,105700,21961876.73,0
+2026-11-01,"Susan Road, Faisalabad",Hi-Octane,12165,16700,3653049.90,2
+2026-11-01,"Susan Road, Faisalabad",Petrol,104771,144600,28783415.80,18
