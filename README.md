@@ -2,6 +2,8 @@
 
 An end-to-end project for a fictional company with 10 fuel stations. **All data is simulated.**
 
+**Live dashboard:** https://naveed-fuel-dashboard.streamlit.app
+
 ```mermaid
 flowchart LR
     csv[4 CSV files] --> raw[Databricks raw tables]
