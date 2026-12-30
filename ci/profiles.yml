@@ -1,0 +1,9 @@
+# Used only by GitHub Actions. It has no password: it builds in a temporary local database.
+fuel_station:
+  target: ci
+  outputs:
+    ci:
+      type: duckdb
+      path: target/workspace.duckdb
+      schema: fuel_dbt
+      threads: 1

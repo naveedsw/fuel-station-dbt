@@ -1,5 +1,7 @@
 # Fuel station analytics: Databricks, dbt and Power BI
 
+[![dbt checks](https://github.com/naveedsw/fuel-station-dbt/actions/workflows/ci.yml/badge.svg)](https://github.com/naveedsw/fuel-station-dbt/actions/workflows/ci.yml)
+
 An end-to-end project for a fictional company with 10 fuel stations. **All data is simulated.**
 
 **Live dashboard:** https://naveed-fuel-dashboard.streamlit.app
@@ -33,6 +35,10 @@ Open `fuel-station-dashboard-design.pbix` in Power BI Desktop to use the filters
 - Compares expected stock with measured stock
 - Builds fact and dimension tables for Power BI
 - Warns when a station loses more than 1% of a product in a month
+
+## Automatic checks (CI/CD)
+- **CI:** on every change to `main` and every pull request, GitHub Actions builds all the models, runs the 14 tests and opens the web dashboard. It uses a temporary DuckDB database, so it needs no password.
+- **CD:** Streamlit updates the live dashboard when `main` changes. Databricks is updated by running `dbt build`.
 
 ## Run it
 1. Upload the files in `data/` to the `workspace.fuel_raw` schema in Databricks, one file at a time. Name each table after its file.
